@@ -4,7 +4,7 @@
 print(f'Loading {__file__}')
 
 import glob
-from bluesky.callbacks import CallbackBase
+from bluesky.callbacks import CallbackBase, LiveTable, LivePlot, LiveFit, LiveFitPlot
 
 
 class SavingCallback(CallbackBase):
